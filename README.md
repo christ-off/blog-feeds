@@ -10,7 +10,7 @@ under "Je recommande ces blogs" on the Jekyll home page.
 
 ```
 EventBridge (daily 06:15 UTC)
-  └─ Lambda (Node.js 22)
+  └─ Lambda (Node.js 24)
        ├─ Reads src/blogs.json (name, url, feedUrl per blog)
        ├─ Fetches + parses each feed (RSS or Atom)
        ├─ Writes about/data/blogs.json to website S3

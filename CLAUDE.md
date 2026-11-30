@@ -42,7 +42,7 @@ aws lambda invoke \
 
 ## Runtime
 
-- Node.js 22, 256 MB, 120s timeout
+- Node.js 24, 256 MB, 120s timeout
 - Native `fetch` for HTTP; `fast-xml-parser` for RSS/Atom parsing
 
 ### Data flow
