@@ -3,3 +3,4 @@ coverage/
 .aws-sam/
 .DS_Store
 /.idea/
+/etc/sbx_*.sh
