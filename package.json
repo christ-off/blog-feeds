@@ -4,10 +4,10 @@
     "test": "vitest run --coverage"
   },
   "devDependencies": {
-    "@aws-sdk/client-cloudfront": "^3.1183.0",
-    "@aws-sdk/client-s3": "^3.1183.0",
+    "@aws-sdk/client-cloudfront": "^3.1200.0",
+    "@aws-sdk/client-s3": "^3.1200.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "vitest": "^5.1.2"
   }
 }
